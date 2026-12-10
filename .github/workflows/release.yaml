@@ -7,6 +7,9 @@ on:
 env:
   WORKING_DIRECTORY: ./packages/marketplace-ts
 
+permissions:
+  contents: write
+
 jobs:
   release:
     runs-on: ubuntu-latest
